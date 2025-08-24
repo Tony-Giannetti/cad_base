@@ -1,0 +1,1 @@
+﻿{"python.testing.pytestEnabled":true,"editor.formatOnSave":true,"files.exclude":{"**/__pycache__":true,"**/*.pyo":true,"**/*.pyc":true},"python.analysis.typeCheckingMode":"basic","python.testing.pytestArgs":["tests"]}
